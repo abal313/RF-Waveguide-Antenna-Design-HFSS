@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35683615/README.md)
 # Full-Wave Electromagnetic, Waveguide & Antenna Design in Ansys HFSS
 
 **Author:** Abolfazl Alizadeh (*Department of Electrical Engineering, Ferdowsi University of Mashhad*)  
@@ -27,7 +26,7 @@
 - **Impedance Characterization ($Z_{11} = R_{\text{in}} + jX_{\text{in}}$):**
   - *Small-Loop Inductive Regime ($1.0\text{--}2.5\text{ GHz}$):* Input reactance increases linearly ($X_{\text{in}} = \omega L > 0$) while radiation resistance remains near $0\ \Omega$.
   - *Parallel Anti-Resonance ($2.78\text{ GHz}$):* Distributed loop capacitance resonates with loop inductance, producing a sharp real resistance peak of $\text{Re}(Z_{11}) \approx 17,000\ \Omega$ simultaneously with the inductive-to-capacitive zero-crossing of $\text{Im}(Z_{11})$.
-- **Magnetic Dipole Far-Field Pattern:** Exhibits deep axial nulls along the loop normal ($	heta = 0^\circ, 180^\circ$) and omnidirectional toroidal radiation peaks ($	heta = \pm 90^\circ$) in the plane of the loop.
+- **Magnetic Dipole Far-Field Pattern:** Exhibits deep axial nulls along the loop normal ($\theta = 0^\circ, 180^\circ$) and omnidirectional toroidal radiation peaks ($\theta = \pm 90^\circ$) in the plane of the loop.
 
 ![Loop Geometry](02_Small_Torus_Loop_Antenna_1_3GHz/01_torus_loop_geometry.png)
 ![Real Impedance Peak](02_Small_Torus_Loop_Antenna_1_3GHz/02_input_impedance_real_peak_17kOhm.png)
@@ -45,3 +44,13 @@
 ![Conical Horn CAD](03_XBand_Conical_Horn_Antenna/01_conical_horn_3d_cad_model.png)
 ![Conical Horn S11](03_XBand_Conical_Horn_Antenna/02_conical_horn_s11_return_loss_8_10GHz.png)
 ![Conical Horn 3D Gain and Polar Pattern](03_XBand_Conical_Horn_Antenna/03_3d_gain_10dBi_and_polar_radiation_pattern.png)
+
+---
+
+## Summary of Simulated RF / Microwave Benchmarks
+
+| Structure | Band | Key Impedance Result | Key Field / Radiation Result |
+| :--- | :--- | :--- | :--- |
+| **Septated T-Junction Waveguide Divider** | $8\text{--}10\text{ GHz}$ (X-band) | $|S_{11}| = -17\text{ to }-14\text{ dB}$ (sym.); $-32.0\text{ dB}$ at $8.95\text{ GHz}$ (offset) | Equal $-3.5\text{ dB}$ split (sym.); steered to Port 3 (asym.), $|E|_{\max} = 3.77\times 10^3\text{ V/m}$ |
+| **Small Torus Loop Antenna** | $1\text{--}3\text{ GHz}$ | Parallel anti-resonance at $2.78\text{ GHz}$ ($\text{Re}(Z_{11}) \approx 17\text{ k}\Omega$) | Magnetic-dipole nulls at $\theta = 0^\circ, 180^\circ$; toroidal peaks at $\theta = \pm 90^\circ$ |
+| **Conical Horn Antenna** | $8\text{--}10\text{ GHz}$ (X-band) | Broadband $|S_{11}|$ from $-21.2\text{ dB}$ ($8\text{ GHz}$) to $-34.0\text{ dB}$ ($10\text{ GHz}$) | Single-lobe directive beam, peak linear gain $10.22$ ($\approx 10.1\text{ dBi}$) |
